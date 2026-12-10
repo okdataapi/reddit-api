@@ -2,9 +2,9 @@
 
 **Reddit data API · Reddit post search · Reddit comments and threads · subreddit posts · Reddit user profiles · Reddit trending searches.**
 
-Examples for the [okdata](https://okdata.online/?src=gh-reddit-api) Reddit API: 11 live endpoints behind one API key, pay per call from $0.002. No Reddit login, no cookies and no browser, so there is no account to get blocked.
+Examples for the [okdata](https://okdata.online/?src=gh-reddit-api) Reddit API: 13 live endpoints behind one API key, pay per call from $0.002. No Reddit login, no cookies and no browser, so there is no account to get blocked.
 
-[Sign up free ($0.10 of trial credit)](https://okdata.online/signup/?src=gh-reddit-api) · [All Reddit endpoints](https://okdata.online/apis/reddit/?src=gh-reddit-api) · [Use it from Claude, Cursor or any MCP client](https://okdata.online/mcp/?src=gh-reddit-api)
+[Sign up free ($0.20 of trial credit)](https://okdata.online/signup/?src=gh-reddit-api) · [All Reddit endpoints](https://okdata.online/apis/reddit/?src=gh-reddit-api) · [Use it from Claude, Cursor or any MCP client](https://okdata.online/mcp/?src=gh-reddit-api)
 
 ## Endpoints
 
@@ -21,6 +21,8 @@ Examples for the [okdata](https://okdata.online/?src=gh-reddit-api) Reddit API: 
 | [Reddit user posts](https://okdata.online/apis/reddit/users/posts/list/?src=gh-reddit-api) | The posts a user has made, newest first: title, text, community, score and comment count. | $0.002 a call | `GET /v1/reddit/users/posts/list` |
 | [Reddit user active communities](https://okdata.online/apis/reddit/users/subreddits/list/?src=gh-reddit-api) | The communities a user is active in, each as an account: name, description and members (in followers). The whole list in one answer. | $0.002 a call | `GET /v1/reddit/users/subreddits/list` |
 | [Reddit video transcript](https://okdata.online/apis/reddit/posts/transcript/get/?src=gh-reddit-api) | The captions of a Reddit-hosted video post, with timestamps. A post without captions comes back not_found and is charged like any lookup. | $0.004 a call | `GET /v1/reddit/posts/transcript/get` |
+| [Reddit search inside a community](https://okdata.online/apis/reddit/subreddits/posts/search/?src=gh-reddit-api) | Search the posts of one subreddit by keyword, by relevance, newest or top, optionally within a time range: title, text, score, comments and time. | $0.004 a call | `GET /v1/reddit/subreddits/posts/search` |
+| [Reddit user comments](https://okdata.online/apis/reddit/users/comments/list/?src=gh-reddit-api) | The comments a Reddit user has written, newest or top first, 25 a page: the comment's opening text, score, time, and the post and community it is under. | $0.002 a call | `GET /v1/reddit/users/comments/list` |
 
 ## Quick start
 
@@ -67,7 +69,7 @@ Then ask in plain words, for example "Reddit post search: saturn rings". The age
 
 **Do I need a Reddit account?** No. The data is public content, fetched on the server; your own account is never involved.
 
-**How is it billed?** Each endpoint has its own price, listed above for one call; endpoints billed per item count what comes back. New accounts get $0.10 to try; after that, top-ups start at $10 and never expire, with no subscription. Pricing: https://okdata.online/pricing/?src=gh-reddit-api · Billing details: https://okdata.online/docs/billing/?src=gh-reddit-api
+**How is it billed?** Each endpoint has its own price, listed above for one call; endpoints billed per item count what comes back. New keys come with $0.20 of trial credit; after that you pay per call, the balance never expires, and there is no subscription. Pricing: https://okdata.online/pricing/?src=gh-reddit-api · Billing details: https://okdata.online/docs/billing/?src=gh-reddit-api
 
 **Can I page through results?** Each page of a list is one call: pass `page.next_cursor` back as `cursor` for the next one. A cursor stays valid for 24 hours.
 
@@ -77,7 +79,7 @@ Then ask in plain words, for example "Reddit post search: saturn rings". The age
 
 **Reddit 数据 API · Reddit 帖子搜索 · Reddit 评论采集 · Reddit 社区热帖 · Reddit 用户 · Reddit 视频字幕。**
 
-okdata 的Reddit接口示例：11 个接口在线可用，一个 API Key 调用，按次计费（$0.002 起），不用登录平台账号、不用 Cookie。中文文档：https://okdata.online/zh/apis/reddit/?src=gh-reddit-api · 注册：https://okdata.online/zh/signup/?src=gh-reddit-api · 接入 AI（MCP）：https://okdata.online/zh/mcp/?src=gh-reddit-api
+okdata 的Reddit接口示例：13 个接口在线可用，一个 API Key 调用，按次计费（$0.002 起），不用登录平台账号、不用 Cookie。中文文档：https://okdata.online/zh/apis/reddit/?src=gh-reddit-api · 注册：https://okdata.online/zh/signup/?src=gh-reddit-api · 接入 AI（MCP）：https://okdata.online/zh/mcp/?src=gh-reddit-api
 
 ## License
 
