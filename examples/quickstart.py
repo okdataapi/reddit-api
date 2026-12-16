@@ -10,7 +10,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-URL = "https://api.okdata.online/v1/reddit/posts/search"
+URL = "https://api.okdata.online/v1/reddit/search/posts"
 PARAMS = {"query": "saturn rings"}
 
 
