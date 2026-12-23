@@ -2,7 +2,7 @@
 
 **Reddit data API · Reddit post search · Reddit comments and threads · subreddit posts · Reddit user profiles · Reddit trending searches.**
 
-Examples for the [okdata](https://okdata.online/?src=gh-reddit-api) Reddit API: 13 live endpoints behind one API key, pay per call from $0.0025. No Reddit login, no cookies and no browser, so there is no account to get blocked.
+Examples for the [okdata](https://okdata.online/?src=gh-reddit-api) Reddit API: 19 live endpoints behind one API key, pay per call from $0.0025. No Reddit login, no cookies and no browser, so there is no account to get blocked.
 
 [Sign up free ($0.20 of trial credit)](https://okdata.online/signup/?src=gh-reddit-api) · [All Reddit endpoints](https://okdata.online/apis/reddit/?src=gh-reddit-api) · [Use it from Claude, Cursor or any MCP client](https://okdata.online/mcp/?src=gh-reddit-api)
 
@@ -23,6 +23,12 @@ Examples for the [okdata](https://okdata.online/?src=gh-reddit-api) Reddit API: 
 | [Reddit video transcript](https://okdata.online/apis/reddit/posts/transcript/get/?src=gh-reddit-api) | The captions of a Reddit-hosted video post, with timestamps. A post without captions comes back not_found and is charged like any lookup. | $0.005 a call | `GET /v1/reddit/get/post_transcript` |
 | [Reddit search inside a community](https://okdata.online/apis/reddit/subreddits/posts/search/?src=gh-reddit-api) | Search the posts of one subreddit by keyword, by relevance, newest or top, optionally within a time range: title, text, score, comments and time. | $0.005 a call | `GET /v1/reddit/search/subreddit_posts` |
 | [Reddit user comments](https://okdata.online/apis/reddit/users/comments/list/?src=gh-reddit-api) | The comments a Reddit user has written, newest or top first, 25 a page: the comment's opening text, score, time, and the post and community it is under. | $0.0025 a call | `GET /v1/reddit/list/user_comments` |
+| [Reddit comment replies](https://okdata.online/apis/reddit/comments/replies/list/?src=gh-reddit-api) | The replies under one comment, by the post and comment IDs (post_id and id of a comment from reddit.posts.comments.list) or the comment link: text, replier, score, depth and the comment each answers (parent_id). ext.more_replies marks a reply with more replies under it. | $0.0025 a call | `GET /v1/reddit/list/comment_replies` |
+| [Reddit News and Games feeds](https://okdata.online/apis/reddit/feeds/posts/list/?src=gh-reddit-api) | The posts on Reddit's News feed (the news communities' posts, with the article link in ext.link) or its Games feed, as Reddit orders them: title, community, author, score and comment count. | $0.0025 a call | `GET /v1/reddit/list/feed_posts` |
+| [Reddit community highlights](https://okdata.online/apis/reddit/subreddits/highlights/list/?src=gh-reddit-api) | A community's highlighted (pinned) posts, as shown at the top of the community: title, author, score and comment count. A community that pins nothing answers an empty list. | $0.0025 a call | `GET /v1/reddit/list/subreddit_highlights` |
+| [Reddit Explore topics](https://okdata.online/apis/reddit/topics/list/?src=gh-reddit-api) | The topics on Reddit's Explore page (Games, Technology, Sports and so on): name, link and the topic ID that reddit.topics.subreddits.list takes. | $0.0025 a call | `GET /v1/reddit/list/topics` |
+| [Reddit communities in a topic](https://okdata.online/apis/reddit/topics/subreddits/list/?src=gh-reddit-api) | The communities Reddit lists under an Explore topic, in its order, as accounts: name, description, icon, and weekly visitors (ext.weekly_visitors). most_visited gives the most visited communities across Reddit. | $0.0025 a call | `GET /v1/reddit/list/topic_subreddits` |
+| [Reddit search suggestions](https://okdata.online/apis/reddit/suggestions/list/?src=gh-reddit-api) | The searches Reddit's search box suggests for what has been typed so far, in its order. | $0.0025 a call | `GET /v1/reddit/list/suggestions` |
 
 ## Quick start
 
@@ -79,7 +85,7 @@ Then ask in plain words, for example "Reddit post search: saturn rings". The age
 
 **Reddit 数据 API · Reddit 帖子搜索 · Reddit 评论采集 · Reddit 社区热帖 · Reddit 用户 · Reddit 视频字幕。**
 
-okdata 的Reddit接口示例：13 个接口在线可用，一个 API Key 调用，按次计费（$0.0025 起），不用登录平台账号、不用 Cookie。中文文档：https://okdata.online/zh/apis/reddit/?src=gh-reddit-api · 注册：https://okdata.online/zh/signup/?src=gh-reddit-api · 接入 AI（MCP）：https://okdata.online/zh/mcp/?src=gh-reddit-api
+okdata 的Reddit接口示例：19 个接口在线可用，一个 API Key 调用，按次计费（$0.0025 起），不用登录平台账号、不用 Cookie。中文文档：https://okdata.online/zh/apis/reddit/?src=gh-reddit-api · 注册：https://okdata.online/zh/signup/?src=gh-reddit-api · 接入 AI（MCP）：https://okdata.online/zh/mcp/?src=gh-reddit-api
 
 ## License
 
